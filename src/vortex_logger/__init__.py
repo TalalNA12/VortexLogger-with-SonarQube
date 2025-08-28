@@ -1,2 +1,3 @@
-from . import insecure_logger  # make the name exist for __all__ exports
-__all__ = ["insecure_logger"]
+from .secure_logger import get_master_key, log_login, sanitize
+
+__all__ = ["get_master_key", "log_login", "sanitize"]

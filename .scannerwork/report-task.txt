@@ -2,5 +2,5 @@ projectKey=VortexLogger
 serverUrl=http://localhost:9000
 serverVersion=25.8.0.112029
 dashboardUrl=http://localhost:9000/dashboard?id=VortexLogger
-ceTaskId=09ab6746-7d5d-4d01-8aa5-4ec8efec8ca2
-ceTaskUrl=http://localhost:9000/api/ce/task?id=09ab6746-7d5d-4d01-8aa5-4ec8efec8ca2
+ceTaskId=3f694427-c698-40dc-b0b7-6f1ea0fb0ecb
+ceTaskUrl=http://localhost:9000/api/ce/task?id=3f694427-c698-40dc-b0b7-6f1ea0fb0ecb
